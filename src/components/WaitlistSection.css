@@ -1,0 +1,46 @@
+.waitlist__card {
+  padding: 60px 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, var(--navy-850), var(--navy-950));
+  position: relative;
+  overflow: hidden;
+}
+
+.waitlist__card::before {
+  content: '';
+  position: absolute;
+  bottom: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 480px;
+  height: 280px;
+  background: radial-gradient(ellipse, rgba(215, 255, 63, 0.14), transparent 70%);
+  pointer-events: none;
+}
+
+.waitlist__card h2 {
+  margin-top: 14px;
+  font-size: clamp(24px, 3.4vw, 34px);
+  max-width: 480px;
+}
+
+.waitlist__card p {
+  margin-top: 12px;
+  max-width: 420px;
+}
+
+.waitlist__form-wrap {
+  margin-top: 30px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 620px) {
+  .waitlist__card {
+    padding: 44px 24px;
+  }
+}

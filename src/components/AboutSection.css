@@ -1,0 +1,39 @@
+.about {
+  border-top: 1px solid var(--line-soft);
+}
+
+.about__inner {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  max-width: 760px;
+}
+
+.about__photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--line-soft-strong);
+}
+
+.about__text h2 {
+  font-size: clamp(24px, 3vw, 36px);
+  margin-bottom: 24px;
+}
+
+.about__text p {
+  font-size: 16.5px;
+  color: var(--ink-1);
+  line-height: 1.75;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 600px) {
+  .about__inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

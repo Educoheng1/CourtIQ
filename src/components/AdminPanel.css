@@ -1,0 +1,141 @@
+.admin-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(6, 9, 13, 0.86);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.admin-panel {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  background: linear-gradient(180deg, var(--navy-850), var(--navy-950));
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 22px;
+  padding: 40px;
+}
+
+.admin-panel h2 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+
+.admin-panel__note {
+  margin-top: 12px;
+  font-size: 13.5px;
+  max-width: 440px;
+}
+
+.admin-panel__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-soft-strong);
+  background: transparent;
+  color: var(--ink-1);
+  cursor: pointer;
+}
+
+.admin-panel__close:hover {
+  border-color: var(--volt);
+  color: var(--volt);
+}
+
+.admin-panel__unlock {
+  margin-top: 22px;
+  display: flex;
+  gap: 10px;
+}
+
+.admin-panel__unlock input {
+  flex: 1;
+  background: var(--navy-900);
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--ink-0);
+  font-size: 14.5px;
+  font-family: var(--font-body);
+}
+
+.admin-panel__unlock input:focus {
+  border-color: var(--volt);
+  outline: none;
+}
+
+.admin-panel__error {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--clay);
+}
+
+.admin-panel__list {
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-panel__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border: 1px solid var(--line-soft);
+  border-radius: 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-panel__row-label {
+  display: block;
+  font-size: 14px;
+  color: var(--ink-0);
+  font-weight: 500;
+}
+
+.admin-panel__row-count {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--volt);
+  margin-top: 2px;
+}
+
+.admin-panel__row-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-panel__btn {
+  padding: 9px 16px;
+  font-size: 13px;
+}
+
+.admin-panel__clear {
+  background: none;
+  border: none;
+  color: var(--ink-3);
+  font-size: 12.5px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.admin-panel__clear:hover {
+  color: var(--clay);
+}
+
+.admin-panel__clear:disabled,
+.admin-panel__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,238 @@
+.survey-form-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(6, 9, 13, 0.86);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 20px 80px;
+  overflow-y: auto;
+  animation: overlayIn 0.25s ease;
+}
+
+@keyframes overlayIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.survey-form {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  background: linear-gradient(180deg, var(--navy-850), var(--navy-950));
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 24px;
+  padding: 44px 40px 40px;
+  animation: formIn 0.35s var(--ease-out);
+}
+
+@keyframes formIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.survey-form__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--line-soft-strong);
+  background: transparent;
+  color: var(--ink-1);
+  font-size: 15px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.survey-form__close:hover {
+  border-color: var(--volt);
+  color: var(--volt);
+}
+
+.survey-form__head h2 {
+  margin-top: 12px;
+  font-size: clamp(22px, 3vw, 27px);
+}
+
+.survey-form form {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field__label {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-0);
+}
+
+.field__required {
+  color: var(--volt);
+}
+
+.field__hint {
+  font-size: 12.5px;
+  color: var(--ink-3);
+  margin-top: -4px;
+}
+
+.field input[type='text'],
+.field input[type='email'],
+.field input[type='number'],
+.field select,
+.field textarea {
+  width: 100%;
+  background: var(--navy-900);
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--ink-0);
+  font-size: 14.5px;
+  font-family: var(--font-body);
+  transition: border-color 0.2s ease;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--volt);
+  outline: none;
+}
+
+.field__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.field__chip {
+  padding: 9px 15px;
+  border-radius: 100px;
+  border: 1px solid var(--line-soft-strong);
+  background: var(--navy-900);
+  color: var(--ink-1);
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.field__chip:hover {
+  border-color: var(--ink-2);
+}
+
+.field__chip--active {
+  background: var(--volt);
+  border-color: var(--volt);
+  color: var(--volt-ink);
+  font-weight: 600;
+}
+
+.field__scale-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.field__scale-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--line-soft-strong);
+  background: var(--navy-900);
+  color: var(--ink-1);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.field__scale-btn:hover {
+  border-color: var(--ink-2);
+}
+
+.field__scale-btn--active {
+  background: var(--volt);
+  border-color: var(--volt);
+  color: var(--volt-ink);
+  font-weight: 700;
+}
+
+.field__scale-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.field--error input,
+.field--error select,
+.field--error textarea {
+  border-color: var(--clay);
+}
+
+.field__error {
+  font-size: 12.5px;
+  color: var(--clay);
+}
+
+.survey-form__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.survey-form__privacy {
+  font-size: 12px;
+  color: var(--ink-3);
+  text-align: center;
+}
+
+.survey-form__thanks {
+  text-align: center;
+  padding: 30px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.survey-form__thanks-icon {
+  font-size: 40px;
+}
+
+.survey-form__thanks h2 {
+  font-size: 24px;
+}
+
+.survey-form__thanks p {
+  max-width: 380px;
+}
+
+.survey-form__thanks .btn {
+  margin-top: 10px;
+}
+
+@media (max-width: 620px) {
+  .survey-form {
+    padding: 36px 22px 32px;
+    border-radius: 18px;
+  }
+}

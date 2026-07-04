@@ -1,0 +1,70 @@
+.waitlist-form {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.waitlist-form__row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.waitlist-form__field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.waitlist-form__field input {
+  width: 100%;
+  background: var(--navy-900);
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 12px;
+  padding: 15px 16px;
+  color: var(--ink-0);
+  font-size: 14.5px;
+  font-family: var(--font-body);
+  transition: border-color 0.2s ease;
+}
+
+.waitlist-form__field input:focus {
+  border-color: var(--volt);
+  outline: none;
+}
+
+.waitlist-form__error {
+  font-size: 12px;
+  color: var(--clay);
+  padding-left: 4px;
+}
+
+.waitlist-form__submit {
+  white-space: nowrap;
+  padding: 15px 26px;
+}
+
+.waitlist-form--done {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  background: var(--navy-900);
+  border: 1px solid var(--line-soft-strong);
+  border-radius: 14px;
+  font-size: 15px;
+  color: var(--ink-0);
+}
+
+.waitlist-form--done span {
+  font-size: 22px;
+}
+
+@media (max-width: 700px) {
+  .waitlist-form__row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

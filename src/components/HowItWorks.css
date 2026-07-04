@@ -1,0 +1,84 @@
+.how {
+  border-top: 1px solid var(--line-soft);
+}
+
+.how__rally {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.how__step {
+  position: relative;
+  padding: 0 26px 0 0;
+}
+
+.how__step:first-child {
+  padding-left: 0;
+}
+
+.how__step-head {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.how__step-count {
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--volt);
+  line-height: 1;
+}
+
+.how__step-of {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.how__step-title {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.how__step-body {
+  margin-top: 10px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.how__connector {
+  position: absolute;
+  top: 22px;
+  right: -4px;
+  width: 34px;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--line-soft-strong) 0,
+    var(--line-soft-strong) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+@media (max-width: 900px) {
+  .how__rally {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 40px;
+  }
+  .how__step {
+    padding-right: 20px;
+  }
+  .how__connector {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .how__rally {
+    grid-template-columns: 1fr;
+  }
+}
